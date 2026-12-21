@@ -275,13 +275,13 @@ function TourDetail({ slug }) {
   useEffect(() => {
     if (!tour) return undefined
 
-    const siteUrl = (import.meta.env.VITE_SITE_URL || '').replace(/\\/+$/, '')
+    const siteUrl = (import.meta.env.VITE_SITE_URL || '').replace(/\/+$/, '')
     const canonicalUrl = siteUrl ? `${siteUrl}/tours/${encodeURIComponent(tour.slug || slug)}` : ''
     const title = `${tour.name} | Sri Lanka Tour Package - THARAKA TRAVELS`
     const description = String(
       tour.short_description || tour.description ||
       `Explore ${tour.name} with private transport from THARAKA TRAVELS in Sri Lanka.`
-    ).replace(/\\s+/g, ' ').trim().slice(0, 300)
+    ).replace(/\s+/g, ' ').trim().slice(0, 300)
 
     document.title = title
 

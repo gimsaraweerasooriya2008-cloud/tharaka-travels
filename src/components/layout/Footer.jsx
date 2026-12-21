@@ -138,7 +138,7 @@ export default function Footer() {
             <h3 className="text-base font-extrabold">Contact Details</h3>
 
             <div className="mt-4 grid gap-3 text-sm text-white/70">
-              {import.meta.env.VITE_CONTACT_PHONE && <a href={`tel:${import.meta.env.VITE_CONTACT_PHONE.replace(/\\s/g, '')}`} className="flex items-center gap-2 transition hover:text-[#C9A227]"><Phone size={15} />{import.meta.env.VITE_CONTACT_PHONE}</a>}
+              {import.meta.env.VITE_CONTACT_PHONE && <a href={`tel:${import.meta.env.VITE_CONTACT_PHONE.replace(/\s/g, '')}`} className="flex items-center gap-2 transition hover:text-[#C9A227]"><Phone size={15} />{import.meta.env.VITE_CONTACT_PHONE}</a>}
               {import.meta.env.VITE_CONTACT_EMAIL && <a href={`mailto:${import.meta.env.VITE_CONTACT_EMAIL}`} className="flex items-center gap-2 transition hover:text-[#C9A227]"><Mail size={15} />{import.meta.env.VITE_CONTACT_EMAIL}</a>}
               {import.meta.env.VITE_CONTACT_LOCATION && <p className="flex items-center gap-2"><MapPin size={15} />{import.meta.env.VITE_CONTACT_LOCATION}</p>}
             </div>

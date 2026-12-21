@@ -1,7 +1,7 @@
 import { useEffect } from 'react'
 import { useLocation } from 'react-router-dom'
 
-const SITE_URL = (import.meta.env.VITE_SITE_URL || '').replace(/\\/+$/, '')
+const SITE_URL = (import.meta.env.VITE_SITE_URL || '').replace(/\/+$/, '')
 const DEFAULT_TITLE = 'THARAKA TRAVELS | Private Transfers & Tours in Sri Lanka'
 const DEFAULT_DESCRIPTION = 'Explore Sri Lanka with THARAKA TRAVELS. Book private airport transfers, chauffeur-driven transport, point-to-point journeys and tailor-made tours.'
 
@@ -27,7 +27,7 @@ function setMeta(attribute, key, content) {
 export default function SeoManager() {
   const location = useLocation()
   useEffect(() => {
-    const path = location.pathname.replace(/\\/$/, '') || '/'
+    const path = location.pathname.replace(/\/$/, '') || '/'
     const config = pageSeo.find((item) => item.match(path)) || { title: DEFAULT_TITLE, description: DEFAULT_DESCRIPTION }
     document.title = config.title
     setMeta('name', 'description', config.description)
