@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useRef, useState } from 'react'
 
-import { LayoutDashboard, Tags, CalendarDays, Users, CarFront, UserRound, Route, BriefcaseBusiness, MapPin, LogOut, Search, ArrowUpRight, Clock3, Menu, X, RefreshCw, AlertCircle, CircleDollarSign, ImagePlus, Eye, ChevronLeft, ChevronRight } from 'lucide-react'
+import { LayoutDashboard, Tags, CalendarDays, Users, CarFront, UserRound, Route, BriefcaseBusiness, MapPin, LogOut, Search, ArrowUpRight, Clock3, Menu, X, RefreshCw, AlertCircle, CircleDollarSign, ImagePlus, Eye, ChevronLeft, ChevronRight, Mail } from 'lucide-react'
 
 import api, { payload } from './api'
 import AdminConfirmDialog from './AdminConfirmDialog'
