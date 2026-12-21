@@ -1,0 +1,3 @@
+export default function SectionHeading({ eyebrow, title, description, action, href = '#' }) {
+  return <div className="mb-5 flex items-end justify-between gap-4"><div><p className="mb-1 text-[18px] font-extrabold uppercase tracking-[.2em] text-eme-orange sm:text-xs">{eyebrow}</p><h2 className="text-2xl font-extrabold leading-tight tracking-tight text-eme-navy sm:text-3xl">{title}</h2>{description && <p className="mt-2 max-w-2xl text-xs leading-5 text-slate-500 sm:text-sm">{description}</p>}</div>{action && <a href={href} className="mb-1 hidden shrink-0 items-center gap-1 text-xs font-extrabold text-eme-navy transition hover:text-eme-orange sm:flex">{action} <span className="text-eme-orange">↗</span></a>}</div>
+}

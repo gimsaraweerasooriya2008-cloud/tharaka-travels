@@ -1,0 +1,48 @@
+@import "tailwindcss";
+@theme { --font-sans: "DM Sans", sans-serif; --font-display: "Cinzel", serif; --color-eme-navy: #123B5D; --color-eme-gold: #C9A227; --color-eme-orange: #C9A227; --color-eme-cream: #F7F5F0; }
+:root { font-family: "DM Sans", sans-serif; color: #17212b; background: #fffdfa; font-synthesis: none; text-rendering: optimizeLegibility; }
+html { scroll-behavior: smooth; }
+body { margin: 0; min-width: 320px; }
+button, input, select, textarea { font: inherit; }
+::selection { background: #C9A227; color: white; }
+
+@keyframes fadeIn { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; } }
+img { max-width: 100%; }
+
+@theme { --text-xs: 0.966rem; --text-sm: 1.127rem; --text-base: 1.288rem; --text-lg: 1.449rem; --text-xl: 1.61rem; --text-2xl: 1.932rem; --text-3xl: 2.415rem; --text-4xl: 2.898rem; --text-5xl: 3.864rem; --text-6xl: 4.83rem; --text-7xl: 5.796rem; --text-8xl: 7.728rem; --text-9xl: 10.304rem; }
+
+
+.phone-input input {
+  border: none;
+  outline: none;
+  background: transparent;
+  width: 100%;
+  min-width: 0;
+  font-size: 14px;
+  font-weight: 600;
+  color: #123b5d;
+}
+
+.phone-input .PhoneInputCountry {
+  margin-right: 12px;
+}
+@keyframes emeTravelRotate {
+  from { transform: rotate(0deg) scale(1.04); }
+  to { transform: rotate(360deg) scale(1.04); }
+}
+@keyframes emeLoaderProgress {
+  0% { width: 8%; }
+  50% { width: 78%; }
+  100% { width: 96%; }
+}
+.eme-travel-loader img { animation: emeTravelRotate 5s linear infinite; }
+.eme-loader-progress { animation: emeLoaderProgress 1.35s ease-in-out infinite; }
+@media (prefers-reduced-motion: reduce) {
+  .eme-travel-loader img, .eme-loader-progress { animation: none; }
+}
+
+
+/* Consistent pointer cursor for clickable controls across the admin dashboard and site. */
+button:not(:disabled) { cursor: pointer; }
+button:disabled { cursor: not-allowed; }
